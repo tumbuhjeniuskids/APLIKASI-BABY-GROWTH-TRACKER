@@ -1,0 +1,62 @@
+{
+  "name": "Baby Growth Tracker · Tumbuh Jenius Kids",
+  "short_name": "Baby Growth",
+  "description": "Tracker harian bayi 0-24 bulan: menyusui & MPASI, reaksi alergi, tidur, popok & kesehatan, milestone, dan imunisasi.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "/catatan-bayi/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#F3FAF8",
+  "theme_color": "#3CB6A0",
+  "categories": [
+    "lifestyle",
+    "health",
+    "parenting"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Catat hari ini",
+      "short_name": "Hari Ini",
+      "url": "./index.html",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
